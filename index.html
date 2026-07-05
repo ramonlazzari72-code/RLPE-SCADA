@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RLPE SCADA</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+        <h2>RLPE SCADA</h2>
+        <span>Ramon Lazzari Projetos Elétricos</span>
+    </div>
+
+    <div class="status">
+        <div id="led" class="led online"></div>
+        <span>CONTROLADOR ONLINE</span>
+    </div>
+
+</header>
+
+<main class="container-fluid py-4">
+
+    <!-- PAINEL SUPERIOR -->
+    
+    <div class="row g-3">
+
+    <!-- RESERVATÓRIO -->
+    <div class="col-lg-3">
+
+        <div class="card bg-dark text-white h-100">
+
+            <div class="card-header">
+                Reservatório
+            </div>
+
+            <div class="card-body text-center">
+
+                <div class="tank">
+                    <div id="water" class="water"></div>
+                </div>
+
+                <h1 id="nivel" class="mt-3">--%</h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- INFORMAÇÕES -->
+
+    <div class="col-lg-3">
+
+        <div class="card bg-dark text-white h-100">
+
+            <div class="card-header">
+                Informações
+            </div>
+
+            <div class="card-body">
+
+                <div class="infoBox">
+                    <small>Nível</small>
+                    <h3 id="nivelTexto">--%</h3>
+                </div>
+
+                <div class="infoBox">
+                    <small>Distância</small>
+                    <h3 id="distancia">--</h3>
+                </div>
+
+                <div class="infoBox">
+                    <small>Volume</small>
+                    <h3 id="volume">--</h3>
+                </div>
+
+                <div class="infoBox">
+                    <small>Status</small>
+                    <h4 id="status">--</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- HISTÓRICO -->
+ <!--
+    <div class="col-lg-6">
+
+        <div class="card bg-dark text-white h-100">
+
+            <div class="card-header d-flex justify-content-between">
+
+                <span>Histórico do Nível</span>
+
+                <small>Hoje</small>
+
+            </div>
+
+            <div class="card-body">
+
+                <canvas id="graficoNivel"></canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+    -->
+</div>
+
+    <!-- ENTRADAS DIGITAIS -->
+ <section class="mt-4">
+
+    <h4 class="tituloSecao">
+        Entradas Digitais
+    </h4>
+
+    <div id="cardsEntradas" class="cardsEntradas"></div>
+
+</section>
+
+</div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script> // o chart.js desenha o gráfico
+<script src="app.js"></script>
+
+</body>
+</html>
